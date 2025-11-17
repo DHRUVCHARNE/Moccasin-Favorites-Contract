@@ -1,0 +1,14 @@
+[project]
+name = "moccasin_project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "boa>=0.0.5",
+    "moccasin==0.3.6",
+    "pytest>=9.0.1",
+    "titanoboa>=0.2.5",
+    "titanoboa-zksync>=0.2.9",
+    "vyper==0.4.1",
+]
